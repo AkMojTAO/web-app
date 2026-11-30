@@ -1,0 +1,10 @@
+# Deploys the cron jobs on push to main with no environment: Remi shows it ungated.
+name: Cron jobs
+on:
+  push:
+    branches: [main]
+jobs:
+  deploy-cron:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Deploying ${{ github.repository }}'s cron jobs at ${{ github.sha }}. Sandbox only, nothing is deployed."
